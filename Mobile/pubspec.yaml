@@ -1,0 +1,57 @@
+name: minidizer_mobile
+description: "MINIDIZER — AI-powered educational analyzer (Flutter mobile client)."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management (mirrors the web client's AppContext)
+  provider: ^6.1.2
+
+  # Networking — talks to the same ASP.NET Core backend the web client uses
+  http: ^1.2.2
+
+  # Local persistence (mirrors the web client's sessionStorage/localStorage)
+  shared_preferences: ^2.3.3
+
+  # Fonts matching the web brand (Inter / Plus Jakarta Sans / Noto Sans Arabic / Noto Kufi Arabic)
+  google_fonts: ^6.2.1
+
+  # Six-axis radar chart (mirrors the web client's Recharts hex radar)
+  fl_chart: ^0.69.2
+
+  # File picking (mirrors the web client's drag/drop + browse upload zone)
+  file_picker: ^10.3.10
+
+  # Text extraction from uploaded files (mirrors fileTextExtractor.ts)
+  syncfusion_flutter_pdf: ^27.1.58
+  docx_to_text: ^1.0.1
+
+  # Icons matching the web client's lucide-react icon set
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/minidizer-mark.png
+    - assets/i18n/en.json
+    - assets/i18n/ar.json
+    
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
