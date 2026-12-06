@@ -1,0 +1,113 @@
+{
+  "common": {
+    "appName": "MINIDIZER",
+    "appTagline": "محلل تعليمي مدعوم بالذكاء الاصطناعي",
+    "language": "اللغة",
+    "steps": {
+      "upload": "الرفع",
+      "assessment": "التقييم",
+      "analysis": "التحليل"
+    },
+    "difficulty": {
+      "easy": "سهل",
+      "medium": "متوسط",
+      "hard": "صعب"
+    }
+  },
+  "upload": {
+    "stepLabel": "الخطوة 1 من 3",
+    "title": "ارفع المحتوى التعليمي",
+    "subtitle": "أضف ملف PDF أو DOCX أو TXT، وسيقوم إيدو أناليزر بإنشاء تقييم مخصص منه — ثم يقيس مدى فهم الطالب الفعلي للمادة.",
+    "dropzoneTitle": "أفلت مادتك التعليمية هنا",
+    "dropzoneSubtitle": "أو انقر للتصفح — PDF أو DOCX أو TXT",
+    "unsupportedType": "نوع ملف غير مدعوم. ارفع ملف PDF أو DOCX أو TXT.",
+    "removeFile": "إزالة الملف",
+    "contentPreview": "معاينة المحتوى",
+    "noPreview": "لا توجد معاينة متاحة.",
+    "binaryPreview": "سيتم تحليل هذا الملف من نوع {{ext}} واستخراج محتواه التعليمي عند إنشاء التقييم.",
+    "generateButton": "إنشاء التقييم",
+    "generating": "جارٍ إنشاء التقييم",
+    "generatingSubtitle": "استخراج المفاهيم وكتابة أسئلة متوازنة من مادتك…",
+    "errorGeneric": "حدث خطأ أثناء إنشاء التقييم. يرجى المحاولة مرة أخرى."
+  },
+  "assessment": {
+    "stepLabel": "الخطوة 2 من 3",
+    "topicLabel": "الموضوع: {{topic}}",
+    "questionOf": "السؤال {{current}} من {{total}}",
+    "percentAnswered": "تمت الإجابة عن {{percent}}٪",
+    "explainReasoning": "اشرح سبب اختيارك",
+    "explainPlaceholder": "لماذا اخترت هذه الإجابة؟",
+    "previous": "السابق",
+    "next": "التالي",
+    "submit": "إرسال التقييم",
+    "analyzing": "جارٍ تحليل الفهم",
+    "analyzingSubtitle": "تقييم الإجابات والشروحات وتحديد الفجوات المعرفية…",
+    "noAssessmentTitle": "لا يوجد تقييم محمّل",
+    "noAssessmentDesc": "ارفع محتوى تعليميًا أولًا لإنشاء تقييم.",
+    "goToUpload": "الذهاب إلى الرفع",
+    "analysisError": "تعذر تحليل هذه المحاولة. تحقق من إعدادات Gemini API ثم حاول مرة أخرى."
+  },
+  "analysis": {
+    "stepLabel": "الخطوة 3 من 3",
+    "title": "تحليل التعلّم",
+    "basedOn": "{{title}} · بناءً على {{file}}",
+    "newAssessment": "تقييم جديد",
+    "noAnalysisTitle": "لا يوجد تحليل متاح",
+    "noAnalysisDesc": "أكمل تقييمًا أولًا لعرض لوحة تحليل التعلّم.",
+    "overallScore": "النتيجة الإجمالية",
+    "outOf100": "من 100",
+    "mcqAccuracy": "دقة الاختيار من متعدد",
+    "conceptualUnderstanding": "الفهم المفاهيمي",
+    "criticalThinking": "التفكير النقدي",
+    "explanationQuality": "جودة الشرح",
+    "knowledgeRetention": "الاحتفاظ بالمعرفة",
+    "score": "النتيجة",
+    "radarTitle": "الملف الأدائي",
+    "radarSubtitle": "خريطة مهارات بست أبعاد",
+    "radarDescription": "تقييم من 0 إلى 100 عبر كل بُعد من أبعاد التعلّم",
+    "gapsTitle": "تحليل الفجوات المعرفية",
+    "gapsSubtitle": "مستوى الفهم لكل موضوع، مستخلص من إجابات الطالب",
+    "recsTitle": "توصيات مخصصة",
+    "recsSubtitle": "خطوات تالية مرتبة حسب الأولوية بناءً على هذه المحاولة",
+    "reviewTitle": "مراجعة سؤالًا بسؤال",
+    "reviewSubtitle": "كل سؤال، وإجابة الطالب عليه، وتقييم الذكاء الاصطناعي له",
+    "severitySuffix": "شدة {{level}}",
+    "evidence": "الدليل",
+    "suggested": "مقترح: ",
+    "status": {
+      "strong": "قوي",
+      "partial": "جزئي",
+      "weak": "يحتاج تحسينًا"
+    },
+    "severity": {
+      "low": "منخفضة",
+      "medium": "متوسطة",
+      "high": "عالية"
+    },
+    "correct": "صحيح",
+    "incorrect": "غير صحيح",
+    "studentAnswer": "إجابة الطالب",
+    "correctAnswer": "الإجابة الصحيحة",
+    "noAnswerSelected": "لم يتم اختيار إجابة",
+    "studentExplanation": "شرح الطالب",
+    "understood": "ما فهمه الطالب: ",
+    "missed": "ما فاته الطالب: ",
+    "correction": "التصحيح المقترح: ",
+    "scoreContext": "تُحسب الدرجات من إجابات الطالب، بينما يُنشئ Gemini الملاحظات والتفسيرات النوعية.",
+    "noGaps": "لم تظهر فجوات معرفية واضحة في هذه المحاولة.",
+    "noRecommendations": "لا توجد توصيات إضافية متاحة حاليًا.",
+    "radarNote": "هذه الأبعاد تقديرات إرشادية مبنية على هذا التقييم، وليست قياسات نفسية أو تعليمية معيارية.",
+    "performanceSummary": "ملخص الأداء",
+    "questionsAnswered": "الأسئلة المجاب عنها",
+    "correctAnswers": "الإجابات الصحيحة",
+    "generatedBy": "تقرير تعلّم مدعوم بالذكاء الاصطناعي",
+    "analysisError": "تعذر إكمال التحليل. حاول إرسال التقييم مرة أخرى.",
+    "reasoningReview": "تقييم طريقة التفكير",
+    "explanationLevels": {
+      "strong": "تفسير قوي",
+      "adequate": "تفسير مقبول جزئيًا",
+      "weak": "يحتاج إلى تحسين"
+    },
+    "studentProfile": "الطالب"
+  }
+}

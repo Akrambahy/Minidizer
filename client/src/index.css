@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --brand-beige-60: #E3D8C5;
+  --brand-olive-30: #4B5A3C;
+  --brand-orange-10: #FF8F3A;
+  --bg-paper: #FAF7F2;
+  --text-ink: #1F241B;
+  --text-muted: #4E5647;
+  --olive-hover: #35402A;
+  --amber-bridge: #A66B1E;
+  --border-sand: #D4C7B0;
+}
+
+html, body, #root { min-height: 100%; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--brand-beige-60);
+  color: var(--text-ink);
+  font-family: 'Inter', 'Noto Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+html[dir='rtl'] body {
+  font-family: 'Noto Sans Arabic', 'Tajawal', sans-serif;
+  letter-spacing: 0;
+}
+html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3 {
+  font-family: 'Noto Kufi Arabic', 'Cairo', 'Noto Sans Arabic', sans-serif;
+  letter-spacing: 0;
+}
+h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+button, input, textarea, select { font: inherit; }
+::selection { background: rgba(255, 143, 58, .28); color: var(--text-ink); }
+
+* { scrollbar-width: thin; scrollbar-color: #B6AA94 transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: #B6AA94; border-radius: 999px; }
+
+.focus-ring { outline: none; }
+.focus-ring:focus-visible { outline: 2px solid var(--brand-orange-10); outline-offset: 3px; }
+
+.brand-card {
+  border: 1px solid var(--border-sand);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(31,36,27,.035), 0 8px 24px rgba(31,36,27,.045);
+}
+.brand-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: 10px;
+  background: var(--brand-orange-10);
+  color: var(--text-ink);
+  font-weight: 700;
+  transition: background .18s ease, transform .18s ease;
+}
+.brand-button:hover { background: #F27F2A; }
+.brand-button:active { transform: translateY(1px); }
+.brand-muted { color: var(--text-muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
