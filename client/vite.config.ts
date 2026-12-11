@@ -8,7 +8,7 @@ export default defineConfig({
       // Forwards API calls to the ASP.NET Core backend during `npm run dev`
       // so the client can call relative `/api/...` paths in every environment.
       '/api': {
-        target: 'http://localhost:5265',
+        target: 'https://minidizer.runasp.net',
         changeOrigin: true,
       },
     },
